@@ -132,6 +132,7 @@ yieldmo.com, 3591550211052216798, RESELLER, 6a92c77cfc3d2258
 zmaticoo.com, 113149, RESELLER
 zmaticoo.com, 5135082, RESELLER
 vungle.com, 668f68cc7c55ea0011aa74f3, DIRECT, c107d686becd2d77
+liftoff.ai, 668f68cc7c55ea0011aa74f3, DIRECT, c107d686becd2d77
 betweendigital.com, 45827, RESELLER
 bold-win.com, 165, RESELLER, 71746737d0bab951
 inmobi.com, 23d316d3d980453d8ea0dcf9caec4078, RESELLER, 83e75a7ae333ca9d
